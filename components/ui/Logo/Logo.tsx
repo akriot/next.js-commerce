@@ -9,12 +9,21 @@ const Logo = ({ className = '', ...props }) => (
     {...props}
   >
     <rect width="100%" height="100%" rx="16" fill="var(--secondary)" />
+    <path d="M10 10H22V22H10V10Z" fill="var(--primary)" fillOpacity="0.18" />
     <path
-      fillRule="evenodd"
-      clipRule="evenodd"
-      d="M17.6482 10.1305L15.8785 7.02583L7.02979 22.5499H10.5278L17.6482 10.1305ZM19.8798 14.0457L18.11 17.1983L19.394 19.4511H16.8453L15.1056 22.5499H24.7272L19.8798 14.0457Z"
-      fill="var(--primary)"
+      d="M12 10V8.5C12 6.567 13.567 5 15.5 5H16.5C18.433 5 20 6.567 20 8.5V10"
+      stroke="var(--primary)"
+      strokeWidth="2"
+      strokeLinecap="round"
     />
+    <path
+      d="M10 10H22V22H10V10Z"
+      stroke="var(--primary)"
+      strokeWidth="2"
+      strokeLinejoin="round"
+    />
+    <circle cx="13.5" cy="14" r="1" fill="var(--primary)" />
+    <circle cx="18.5" cy="14" r="1" fill="var(--primary)" />
   </svg>
 )
 
