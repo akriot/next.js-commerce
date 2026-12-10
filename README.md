@@ -79,7 +79,7 @@ For example: Turning `cart` off will disable Cart capabilities.
 
 > NOTE: The selected provider should support the feature that you are toggling. (This means that you can't turn wishlist on if the provider doesn't support this functionality out the box)
 
-- Open `commerce.config.json` 
+- Open `commerce.config.json`
 - You'll see a config file like this:
   ```json
   {
@@ -113,6 +113,13 @@ Our commitment to Open Source can be found [here](https://vercel.com/oss).
 ## License
 
 The components and the rest of this starter are based on [Vercel Commerce](https://github.com/vercel/commerce) and are licensed under the MIT License. See [LICENSE](LICENSE) for the copyright and permission notice.
+
+The shadcn-compatible UI components are adapted from
+[shadcn/ui](https://ui.shadcn.com), and the storefront logo uses the
+[Lucide `Store` icon](https://lucide.dev/icons/store). These materials retain
+their MIT and ISC notices respectively. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the source, license, and
+copyright information for all incorporated third-party materials.
 
 ## Work in progress
 

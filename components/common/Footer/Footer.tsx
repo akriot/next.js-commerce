@@ -5,6 +5,7 @@ import { useRouter } from 'next/router'
 import type { Page } from '@commerce/types/page'
 import getSlug from '@lib/get-slug'
 import { Logo, Container } from '@components/ui'
+import { Button } from '@components/ui/shadcn'
 import { I18nWidget } from '@components/common'
 import s from './Footer.module.css'
 
@@ -30,14 +31,20 @@ const Footer: FC<Props> = ({ className, pages }) => {
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 border-b border-accent-2 py-12 text-primary bg-primary transition-colors duration-150">
           <div className="col-span-1 lg:col-span-2">
-            <Link href="/">
-              <a className="flex flex-initial items-center font-bold md:mr-24">
-                <span className="rounded-full border border-accent-6 mr-2">
-                  <Logo />
-                </span>
-                <span>Storefront</span>
-              </a>
-            </Link>
+            <Button
+              asChild
+              variant="ghost"
+              className="h-auto p-0 font-bold hover:bg-transparent"
+            >
+              <Link href="/">
+                <a className="flex flex-initial items-center md:mr-24">
+                  <span className="rounded-full border border-accent-6 mr-2">
+                    <Logo />
+                  </span>
+                  <span>Storefront</span>
+                </a>
+              </Link>
+            </Button>
           </div>
           <div className="col-span-1 lg:col-span-8">
             <div className="grid md:grid-rows-4 md:grid-cols-3 md:grid-flow-col">
