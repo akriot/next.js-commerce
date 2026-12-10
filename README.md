@@ -110,6 +110,8 @@ Our commitment to Open Source can be found [here](https://vercel.com/oss).
 6. Add proper store values to `.env.local`
 7. Run `yarn dev` to build and watch for code changes
 
+## Licence note: components/ and the rest of the starter are Vercel's MIT code. Keep Vercel's licence text and copyright notice in the repo,README credits vercel/commerce for all its important components and licenses. 
+
 ## Work in progress
 
 We're using Github Projects to keep track of issues in progress and todo's. Here is our [Board](https://github.com/vercel/commerce/projects/1)
